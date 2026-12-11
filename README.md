@@ -67,7 +67,6 @@ Repository: https://github.com/prem-singh2/ai-research-assistant
 
 - GitHub: https://github.com/prem-singh2
 - LinkedIn: https://www.linkedin.com/in/prem-singh2
-- Portfolio: ADD YOUR PRIMARY PORTFOLIO URL
 - Location: Bengaluru, India
 
 ---
